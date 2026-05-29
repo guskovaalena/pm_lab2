@@ -1,0 +1,163 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>pm_lab2: Исходный файл src/Student.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">pm_lab2
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('_student_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Student.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef STUDENT_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define STUDENT_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#include &lt;ostream&gt;</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="class_student.html">   12</a></span><span class="keyword">class </span><a class="code hl_function" href="class_student.html#af9168cedbfa5565cf0b20c1a9d3f5c9d">Student</a> {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    std::string fullName; </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>    std::string faculty; </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>    <span class="keywordtype">int</span> groupNumber;  </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keywordtype">double</span> averageScore;  </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span> </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>    <a class="code hl_function" href="class_student.html#af9168cedbfa5565cf0b20c1a9d3f5c9d">Student</a>();</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    <a class="code hl_function" href="class_student.html#af9168cedbfa5565cf0b20c1a9d3f5c9d">Student</a>(<span class="keyword">const</span> std::string&amp; name, <span class="keyword">const</span> std::string&amp; fac, <span class="keywordtype">int</span> group, <span class="keywordtype">double</span> score);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="class_student.html#a92d33a757275b7a237910e974cd8bd0f">   31</a></span>    <a class="code hl_function" href="class_student.html#a92d33a757275b7a237910e974cd8bd0f">~Student</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    std::string <a class="code hl_function" href="class_student.html#a7dbd31035aac3caf2a087a0e5efae202">getFullName</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    std::string <a class="code hl_function" href="class_student.html#ae6cab24044337246832cc35583974446">getFaculty</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_student.html#a53ddd22cc3d09ba2b6b075bb12929b05">getGroupNumber</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keywordtype">double</span> <a class="code hl_function" href="class_student.html#a71922d23e035f56324741998625425d8">getAverageScore</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span></div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_student.html#a651fab981c8a40ea5d81fb336b798aeb">setFullName</a>(<span class="keyword">const</span> std::string&amp; name);</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_student.html#a003b1865fbbae9014970a49c90bf4d39">setFaculty</a>(<span class="keyword">const</span> std::string&amp; fac);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_student.html#ab2c95b11ae5c499a4b3c3f0d5db367a8">setGroupNumber</a>(<span class="keywordtype">int</span> group);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_student.html#a628326f076ce837d34fa430324e6f459">setAverageScore</a>(<span class="keywordtype">double</span> score);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_student.html#a44b0dc0efbc95f687706f28363e897db">operator&lt;</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_student.html#af9168cedbfa5565cf0b20c1a9d3f5c9d">Student</a>&amp; other) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_student.html#a8ed21df54035f4067179661924875aac">operator&gt;</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_student.html#af9168cedbfa5565cf0b20c1a9d3f5c9d">Student</a>&amp; other) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_student.html#aa4ecd827ebc2511de260111380a3b233">operator&lt;=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_student.html#af9168cedbfa5565cf0b20c1a9d3f5c9d">Student</a>&amp; other) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_student.html#aeb3192f254bbc4d170847898b48d11a4">operator&gt;=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_student.html#af9168cedbfa5565cf0b20c1a9d3f5c9d">Student</a>&amp; other) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_student.html#a8f7c31ed0e331481ac58f12b2e822047">operator==</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_student.html#af9168cedbfa5565cf0b20c1a9d3f5c9d">Student</a>&amp; other) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keywordtype">bool</span> <a class="code hl_function" href="class_student.html#aff490c605b6d490629759cad2795f2e8">operator!=</a>(<span class="keyword">const</span> <a class="code hl_function" href="class_student.html#af9168cedbfa5565cf0b20c1a9d3f5c9d">Student</a>&amp; other) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>    <span class="keyword">friend</span> std::ostream&amp; <a class="code hl_friend" href="class_student.html#a07bff4b34ee18e927d9e711b6aef336f">operator&lt;&lt;</a>(std::ostream&amp; os, <span class="keyword">const</span> <a class="code hl_function" href="class_student.html#af9168cedbfa5565cf0b20c1a9d3f5c9d">Student</a>&amp; s);</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>};</div>
+</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span> </div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclass_student_html_a003b1865fbbae9014970a49c90bf4d39"><div class="ttname"><a href="class_student.html#a003b1865fbbae9014970a49c90bf4d39">Student::setFaculty</a></div><div class="ttdeci">void setFaculty(const std::string &amp;fac)</div><div class="ttdoc">Сеттер для факультета.</div><div class="ttdef"><b>Определения</b> Student.cpp:56</div></div>
+<div class="ttc" id="aclass_student_html_a07bff4b34ee18e927d9e711b6aef336f"><div class="ttname"><a href="class_student.html#a07bff4b34ee18e927d9e711b6aef336f">Student::operator&lt;&lt;</a></div><div class="ttdeci">friend std::ostream &amp; operator&lt;&lt;(std::ostream &amp;os, const Student &amp;s)</div><div class="ttdoc">Оператор вывода в поток.</div><div class="ttdef"><b>Определения</b> Student.cpp:141</div></div>
+<div class="ttc" id="aclass_student_html_a44b0dc0efbc95f687706f28363e897db"><div class="ttname"><a href="class_student.html#a44b0dc0efbc95f687706f28363e897db">Student::operator&lt;</a></div><div class="ttdeci">bool operator&lt;(const Student &amp;other) const</div><div class="ttdoc">Оператор меньше.</div><div class="ttdef"><b>Определения</b> Student.cpp:75</div></div>
+<div class="ttc" id="aclass_student_html_a53ddd22cc3d09ba2b6b075bb12929b05"><div class="ttname"><a href="class_student.html#a53ddd22cc3d09ba2b6b075bb12929b05">Student::getGroupNumber</a></div><div class="ttdeci">int getGroupNumber() const</div><div class="ttdoc">Геттер для номера группы.</div><div class="ttdef"><b>Определения</b> Student.cpp:43</div></div>
+<div class="ttc" id="aclass_student_html_a628326f076ce837d34fa430324e6f459"><div class="ttname"><a href="class_student.html#a628326f076ce837d34fa430324e6f459">Student::setAverageScore</a></div><div class="ttdeci">void setAverageScore(double score)</div><div class="ttdoc">Сеттер для среднего балла.</div><div class="ttdef"><b>Определения</b> Student.cpp:64</div></div>
+<div class="ttc" id="aclass_student_html_a651fab981c8a40ea5d81fb336b798aeb"><div class="ttname"><a href="class_student.html#a651fab981c8a40ea5d81fb336b798aeb">Student::setFullName</a></div><div class="ttdeci">void setFullName(const std::string &amp;name)</div><div class="ttdoc">Сеттер для ФИО.</div><div class="ttdef"><b>Определения</b> Student.cpp:52</div></div>
+<div class="ttc" id="aclass_student_html_a71922d23e035f56324741998625425d8"><div class="ttname"><a href="class_student.html#a71922d23e035f56324741998625425d8">Student::getAverageScore</a></div><div class="ttdeci">double getAverageScore() const</div><div class="ttdoc">Геттер для среднего балла.</div><div class="ttdef"><b>Определения</b> Student.cpp:47</div></div>
+<div class="ttc" id="aclass_student_html_a7dbd31035aac3caf2a087a0e5efae202"><div class="ttname"><a href="class_student.html#a7dbd31035aac3caf2a087a0e5efae202">Student::getFullName</a></div><div class="ttdeci">std::string getFullName() const</div><div class="ttdoc">Геттер для ФИО.</div><div class="ttdef"><b>Определения</b> Student.cpp:35</div></div>
+<div class="ttc" id="aclass_student_html_a8ed21df54035f4067179661924875aac"><div class="ttname"><a href="class_student.html#a8ed21df54035f4067179661924875aac">Student::operator&gt;</a></div><div class="ttdeci">bool operator&gt;(const Student &amp;other) const</div><div class="ttdoc">Оператор больше.</div><div class="ttdef"><b>Определения</b> Student.cpp:89</div></div>
+<div class="ttc" id="aclass_student_html_a8f7c31ed0e331481ac58f12b2e822047"><div class="ttname"><a href="class_student.html#a8f7c31ed0e331481ac58f12b2e822047">Student::operator==</a></div><div class="ttdeci">bool operator==(const Student &amp;other) const</div><div class="ttdoc">Оператор двойное равно</div><div class="ttdef"><b>Определения</b> Student.cpp:118</div></div>
+<div class="ttc" id="aclass_student_html_a92d33a757275b7a237910e974cd8bd0f"><div class="ttname"><a href="class_student.html#a92d33a757275b7a237910e974cd8bd0f">Student::~Student</a></div><div class="ttdeci">~Student()=default</div><div class="ttdoc">Деструктор.</div></div>
+<div class="ttc" id="aclass_student_html_aa4ecd827ebc2511de260111380a3b233"><div class="ttname"><a href="class_student.html#aa4ecd827ebc2511de260111380a3b233">Student::operator&lt;=</a></div><div class="ttdeci">bool operator&lt;=(const Student &amp;other) const</div><div class="ttdoc">Оператор меньше или равно.</div><div class="ttdef"><b>Определения</b> Student.cpp:99</div></div>
+<div class="ttc" id="aclass_student_html_ab2c95b11ae5c499a4b3c3f0d5db367a8"><div class="ttname"><a href="class_student.html#ab2c95b11ae5c499a4b3c3f0d5db367a8">Student::setGroupNumber</a></div><div class="ttdeci">void setGroupNumber(int group)</div><div class="ttdoc">Сеттер для номера группы.</div><div class="ttdef"><b>Определения</b> Student.cpp:60</div></div>
+<div class="ttc" id="aclass_student_html_ae6cab24044337246832cc35583974446"><div class="ttname"><a href="class_student.html#ae6cab24044337246832cc35583974446">Student::getFaculty</a></div><div class="ttdeci">std::string getFaculty() const</div><div class="ttdoc">Геттер для факультета.</div><div class="ttdef"><b>Определения</b> Student.cpp:39</div></div>
+<div class="ttc" id="aclass_student_html_aeb3192f254bbc4d170847898b48d11a4"><div class="ttname"><a href="class_student.html#aeb3192f254bbc4d170847898b48d11a4">Student::operator&gt;=</a></div><div class="ttdeci">bool operator&gt;=(const Student &amp;other) const</div><div class="ttdoc">Оператор больше или равно.</div><div class="ttdef"><b>Определения</b> Student.cpp:109</div></div>
+<div class="ttc" id="aclass_student_html_af9168cedbfa5565cf0b20c1a9d3f5c9d"><div class="ttname"><a href="class_student.html#af9168cedbfa5565cf0b20c1a9d3f5c9d">Student::Student</a></div><div class="ttdeci">Student()</div><div class="ttdoc">Конструктор по умолчанию.</div><div class="ttdef"><b>Определения</b> Student.cpp:13</div></div>
+<div class="ttc" id="aclass_student_html_aff490c605b6d490629759cad2795f2e8"><div class="ttname"><a href="class_student.html#aff490c605b6d490629759cad2795f2e8">Student::operator!=</a></div><div class="ttdeci">bool operator!=(const Student &amp;other) const</div><div class="ttdoc">Оператор неравно</div><div class="ttdef"><b>Определения</b> Student.cpp:130</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>src</b></li><li class="navelem"><b>Student.h</b></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

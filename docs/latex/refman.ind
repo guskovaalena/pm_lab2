@@ -1,0 +1,98 @@
+\begin{theindex}
+
+  \item {BST}, \hyperpage{5}
+    \subitem {insert}, \hyperpage{5}
+    \subitem {search}, \hyperpage{5}
+  \item {BSTNode}, \hyperpage{6}
+    \subitem {BSTNode}, \hyperpage{6}
+
+  \indexspace
+
+  \item {elapsed}
+    \subitem {Timer}, \hyperpage{15}
+
+  \indexspace
+
+  \item {HashTable}, \hyperpage{7}
+    \subitem {HashTable}, \hyperpage{7}
+    \subitem {insert}, \hyperpage{8}
+    \subitem {search}, \hyperpage{8}
+
+  \indexspace
+
+  \item {insert}
+    \subitem {BST}, \hyperpage{5}
+    \subitem {HashTable}, \hyperpage{8}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{19}
+  \item {main.cpp}
+    \subitem {main}, \hyperpage{19}
+    \subitem {readStudentsFromCSV}, \hyperpage{19}
+    \subitem {writeStudentsToCSV}, \hyperpage{20}
+
+  \indexspace
+
+  \item {operator!=}
+    \subitem {Student}, \hyperpage{11}
+  \item {operator$<$}
+    \subitem {Student}, \hyperpage{11}
+  \item {operator$<$$<$}
+    \subitem {Student}, \hyperpage{14}
+    \subitem {Student.cpp}, \hyperpage{21}
+  \item {operator$<$=}
+    \subitem {Student}, \hyperpage{12}
+  \item {operator$>$}
+    \subitem {Student}, \hyperpage{13}
+  \item {operator$>$=}
+    \subitem {Student}, \hyperpage{13}
+  \item {operator==}
+    \subitem {Student}, \hyperpage{12}
+
+  \indexspace
+
+  \item {RBT}, \hyperpage{8}
+  \item {RBTNode}, \hyperpage{9}
+  \item {readStudentsFromCSV}
+    \subitem {main.cpp}, \hyperpage{19}
+
+  \indexspace
+
+  \item {search}
+    \subitem {BST}, \hyperpage{5}
+    \subitem {HashTable}, \hyperpage{8}
+  \item {src/BST.h}, \hyperpage{17}
+  \item {src/HashTable.h}, \hyperpage{17}
+  \item {src/LinearSearch.h}, \hyperpage{18}
+  \item {src/main.cpp}, \hyperpage{18}
+  \item {src/RBT.h}, \hyperpage{20}
+  \item {src/Student.cpp}, \hyperpage{21}
+  \item {src/Student.h}, \hyperpage{22}
+  \item {src/Timer.cpp}, \hyperpage{22}
+  \item {src/Timer.h}, \hyperpage{22}
+  \item {Student}, \hyperpage{9}
+    \subitem {operator!=}, \hyperpage{11}
+    \subitem {operator$<$}, \hyperpage{11}
+    \subitem {operator$<$$<$}, \hyperpage{14}
+    \subitem {operator$<$=}, \hyperpage{12}
+    \subitem {operator$>$}, \hyperpage{13}
+    \subitem {operator$>$=}, \hyperpage{13}
+    \subitem {operator==}, \hyperpage{12}
+    \subitem {Student}, \hyperpage{11}
+  \item {Student.cpp}
+    \subitem {operator$<$$<$}, \hyperpage{21}
+
+  \indexspace
+
+  \item {Timer}, \hyperpage{14}
+    \subitem {elapsed}, \hyperpage{15}
+    \subitem {Timer}, \hyperpage{15}
+
+  \indexspace
+
+  \item {writeStudentsToCSV}
+    \subitem {main.cpp}, \hyperpage{20}
+
+\end{theindex}

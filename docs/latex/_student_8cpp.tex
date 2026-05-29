@@ -1,0 +1,45 @@
+\doxysection{Файл src/\+\+Student.cpp}
+\hypertarget{_student_8cpp}{}\label{_student_8cpp}\index{src/Student.cpp@{src/Student.cpp}}
+
+
+Реализация методов класса \doxylink{class_student}{Student} и перегруженных операторов.  
+
+
+{\ttfamily \+\#include "{}Student.\+h"{}}\newline
+{\ttfamily \+\#include $<$iomanip$>$}\newline
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+std::\+ostream \& \doxymbox{\hyperlink{_student_8cpp_a07bff4b34ee18e927d9e711b6aef336f}{operator$<$$<$}} (std::\+ostream \&os, const \doxymbox{\hyperlink{class_student}{Student}} \&s)
+\begin{DoxyCompactList}\small\item\em Оператор вывода в поток. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Реализация методов класса \doxylink{class_student}{Student} и перегруженных операторов. 
+
+
+
+\label{doc-func-members}
+\Hypertarget{_student_8cpp_doc-func-members}
+\doxysubsection{Функции}
+\Hypertarget{_student_8cpp_a07bff4b34ee18e927d9e711b6aef336f}\index{Student.cpp@{Student.cpp}!operator$<$$<$@{operator$<$$<$}}
+\index{operator$<$$<$@{operator$<$$<$}!Student.cpp@{Student.cpp}}
+\doxysubsubsection{\texorpdfstring{operator$<$$<$()}{operator<<()}}
+{\footnotesize\ttfamily \label{_student_8cpp_a07bff4b34ee18e927d9e711b6aef336f} 
+std::\+ostream \& operator$<$$<$ (\begin{DoxyParamCaption}\item[{std::\+ostream \&}]{os}{, }\item[{const \doxymbox{\hyperlink{class_student}{Student}} \&}]{s}{}\end{DoxyParamCaption})}
+
+
+
+Оператор вывода в поток. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em os} & Поток вывода. \\
+\hline
+{\em s} & Студент. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Ссылка на поток.
+\end{DoxyReturn}
+Формат:\+ ФИО, факультет, группа, балл (с двумя знаками после запятой). 

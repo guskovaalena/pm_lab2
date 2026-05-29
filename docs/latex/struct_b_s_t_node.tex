@@ -1,0 +1,62 @@
+\doxysection{Структура BSTNode}
+\hypertarget{struct_b_s_t_node}{}\label{struct_b_s_t_node}\index{BSTNode@{BSTNode}}
+
+
+Узел бинарного дерева поиска.  
+
+
+
+
+{\ttfamily \+\#include $<$BST.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{struct_b_s_t_node_afe12e5ef9f82620834174a489c08b2e7}{BSTNode}} (const std::\+string \&k, const \doxymbox{\hyperlink{class_student}{Student}} \&s)
+\begin{DoxyCompactList}\small\item\em Конструктор узла. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Открытые атрибуты}
+\begin{DoxyCompactItemize}
+\item 
+\Hypertarget{struct_b_s_t_node_aa1a3ac4e10e0f7e0bca2f774b9a01ed2}\label{struct_b_s_t_node_aa1a3ac4e10e0f7e0bca2f774b9a01ed2} 
+std::\+string {\bfseries key}
+\begin{DoxyCompactList}\small\item\em Ключ (ФИО). \end{DoxyCompactList}\item 
+\Hypertarget{struct_b_s_t_node_aaf3adfb694fc1a3ab6b136fa65f8f751}\label{struct_b_s_t_node_aaf3adfb694fc1a3ab6b136fa65f8f751} 
+std::\+vector$<$ \doxymbox{\hyperlink{class_student}{Student}} $>$ {\bfseries students}
+\begin{DoxyCompactList}\small\item\em Студенты с этим ключом \end{DoxyCompactList}\item 
+\Hypertarget{struct_b_s_t_node_ad3749f519572d82177ea184efe84beb2}\label{struct_b_s_t_node_ad3749f519572d82177ea184efe84beb2} 
+\doxymbox{\hyperlink{struct_b_s_t_node}{BSTNode}} \texorpdfstring{$\ast$}{*} {\bfseries left}
+\item 
+\Hypertarget{struct_b_s_t_node_a864a3c35fef3f0ea7bc9b2fd04c985ed}\label{struct_b_s_t_node_a864a3c35fef3f0ea7bc9b2fd04c985ed} 
+\doxymbox{\hyperlink{struct_b_s_t_node}{BSTNode}} \texorpdfstring{$\ast$}{*} {\bfseries right}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Узел бинарного дерева поиска. 
+
+\label{doc-constructors}
+\Hypertarget{struct_b_s_t_node_doc-constructors}
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{struct_b_s_t_node_afe12e5ef9f82620834174a489c08b2e7}\index{BSTNode@{BSTNode}!BSTNode@{BSTNode}}
+\index{BSTNode@{BSTNode}!BSTNode@{BSTNode}}
+\doxysubsubsection{\texorpdfstring{BSTNode()}{BSTNode()}}
+{\footnotesize\ttfamily \label{struct_b_s_t_node_afe12e5ef9f82620834174a489c08b2e7} 
+BSTNode::\+\+BSTNode (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{k}{, }\item[{const \doxymbox{\hyperlink{class_student}{Student}} \&}]{s}{}\end{DoxyParamCaption})}
+
+
+
+Конструктор узла. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em k} & Ключ. \\
+\hline
+{\em s} & Студент (добавляется в вектор). \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов структур находятся в файлах:\+\begin{DoxyCompactItemize}
+\item 
+src/\+BST.\+h\item 
+src/\+BST.\+cpp\end{DoxyCompactItemize}

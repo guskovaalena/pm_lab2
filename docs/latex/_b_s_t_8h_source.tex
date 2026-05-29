@@ -1,0 +1,39 @@
+\doxysection{BST.\+h}
+\hypertarget{_b_s_t_8h_source}{}\label{_b_s_t_8h_source}\index{src/BST.h@{src/BST.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ BST\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ BST\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}Student.h"{}}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00011\ \textcolor{keyword}{struct\ }\doxymbox{\hyperlink{struct_b_s_t_node_afe12e5ef9f82620834174a489c08b2e7}{BSTNode}}\ \{}
+\DoxyCodeLine{00012\ \ \ \ \ std::string\ \doxymbox{\hyperlink{struct_b_s_t_node_aa1a3ac4e10e0f7e0bca2f774b9a01ed2}{key}};\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00013\ \ \ \ \ std::vector<Student>\ \doxymbox{\hyperlink{struct_b_s_t_node_aaf3adfb694fc1a3ab6b136fa65f8f751}{students}};\ }
+\DoxyCodeLine{00014\ \ \ \ \ \doxymbox{\hyperlink{struct_b_s_t_node_afe12e5ef9f82620834174a489c08b2e7}{BSTNode}}*\ left;}
+\DoxyCodeLine{00015\ \ \ \ \ \doxymbox{\hyperlink{struct_b_s_t_node_afe12e5ef9f82620834174a489c08b2e7}{BSTNode}}*\ right;}
+\DoxyCodeLine{00016\ \ \ \ \ }
+\DoxyCodeLine{00022\ \ \ \ \ \doxymbox{\hyperlink{struct_b_s_t_node_afe12e5ef9f82620834174a489c08b2e7}{BSTNode}}(\textcolor{keyword}{const}\ std::string\&\ k,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_student}{Student}}\&\ s);}
+\DoxyCodeLine{00023\ \};}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00030\ \textcolor{keyword}{class\ }BST\ \{}
+\DoxyCodeLine{00031\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00032\ \ \ \ \ \doxymbox{\hyperlink{struct_b_s_t_node}{BSTNode}}*\ root;}
+\DoxyCodeLine{00033\ \ \ \ \ }
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{void}\ insert(\doxymbox{\hyperlink{struct_b_s_t_node}{BSTNode}}*\&\ node,\ \textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_student}{Student}}\&\ s);}
+\DoxyCodeLine{00035\ \ \ \ \ std::vector<Student>\ search(\doxymbox{\hyperlink{struct_b_s_t_node}{BSTNode}}*\ node,\ \textcolor{keyword}{const}\ std::string\&\ key)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{void}\ clear(\doxymbox{\hyperlink{struct_b_s_t_node}{BSTNode}}*\ node);}
+\DoxyCodeLine{00037\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00038\ \ \ \ \ BST();}
+\DoxyCodeLine{00039\ \ \ \ \ \string~BST();}
+\DoxyCodeLine{00040\ \ \ \ \ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{void}\ insert(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_student}{Student}}\&\ s);}
+\DoxyCodeLine{00046\ \ \ \ \ }
+\DoxyCodeLine{00052\ \ \ \ \ std::vector<Student>\ search(\textcolor{keyword}{const}\ std::string\&\ key)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00053\ \};}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

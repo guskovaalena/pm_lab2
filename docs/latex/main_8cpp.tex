@@ -1,0 +1,116 @@
+\doxysection{Файл src/\+main.cpp}
+\hypertarget{main_8cpp}{}\label{main_8cpp}\index{src/main.cpp@{src/main.cpp}}
+
+
+Главный модуль программы для сравнения алгоритмов поиска.  
+
+
+{\ttfamily \+\#include $<$iostream$>$}\newline
+{\ttfamily \+\#include $<$vector$>$}\newline
+{\ttfamily \+\#include $<$map$>$}\newline
+{\ttfamily \+\#include $<$fstream$>$}\newline
+{\ttfamily \+\#include $<$sstream$>$}\newline
+{\ttfamily \+\#include $<$filesystem$>$}\newline
+{\ttfamily \+\#include $<$algorithm$>$}\newline
+{\ttfamily \+\#include "{}Student.\+h"{}}\newline
+{\ttfamily \+\#include "{}Timer.\+h"{}}\newline
+{\ttfamily \+\#include "{}Linear\+Search.\+h"{}}\newline
+{\ttfamily \+\#include "{}BST.\+h"{}}\newline
+{\ttfamily \+\#include "{}RBT.\+h"{}}\newline
+{\ttfamily \+\#include "{}Hash\+Table.\+h"{}}\newline
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+std::\+vector$<$ \doxymbox{\hyperlink{class_student}{Student}} $>$ \doxymbox{\hyperlink{main_8cpp_ad7e66f4d10861248163575f85fe57a9d}{read\+Students\+From\+CSV}} (const std::\+string \&filename)
+\begin{DoxyCompactList}\small\item\em Чтение данных студентов из CSV-\/файла. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{main_8cpp_a93db48df6a8f3f0c55f758d3c05f2a10}{write\+Students\+To\+CSV}} (const std::\+vector$<$ \doxymbox{\hyperlink{class_student}{Student}} $>$ \&students, const std::\+string \&filename)
+\begin{DoxyCompactList}\small\item\em Запись вектора студентов в CSV-\/файл. \end{DoxyCompactList}\item 
+int \doxymbox{\hyperlink{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\begin{DoxyCompactList}\small\item\em Точка входа в программу. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Главный модуль программы для сравнения алгоритмов поиска. 
+
+Выполняет замер времени поиска студентов по ФИО с использованием:\+
+\begin{DoxyItemize}
+\item линейного поиска,
+\item бинарного дерева поиска (\doxylink{class_b_s_t}{BST}),
+\item красно-\/чёрного дерева (\doxylink{class_r_b_t}{RBT}),
+\item хэш-\/таблицы,
+\item std::\+multimap.
+\end{DoxyItemize}
+
+Результаты сохраняются в timing\+\_\+data.\+csv и collisions\+\_\+data.\+csv, найденные записи – в папку results. 
+
+\label{doc-func-members}
+\Hypertarget{main_8cpp_doc-func-members}
+\doxysubsection{Функции}
+\Hypertarget{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}\index{main.cpp@{main.cpp}!main@{main}}
+\index{main@{main}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily \label{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+int main (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Точка входа в программу. 
+
+Алгоритм работы:\+
+\begin{DoxyEnumerate}
+\item Определяет папки data, results.
+\item Создаёт файлы timing\+\_\+data.\+csv и collisions\+\_\+data.\+csv.
+\item Для каждого CSV-\/файла в data:\+
+\begin{DoxyItemize}
+\item Загружает студентов.
+\item Выбирает 10 уникальных ключей (ФИО) для поиска.
+\item Для каждого метода поиска:\+
+\begin{DoxyItemize}
+\item Строит структуру данных (если нужно).
+\item Выполняет поиск по всем ключам, собирает найденных студентов.
+\item Сохраняет результат в папку results.
+\item Замеряет время выполнения поиска.
+\item Записывает время и (для хэш-\/таблицы) коллизии в CSV.
+\end{DoxyItemize}
+\end{DoxyItemize}
+\item Выводит итоговые сообщения.
+\end{DoxyEnumerate}
+
+\begin{DoxyReturn}{Возвращает}
+0 при успешном завершении, 1 при ошибке. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_ad7e66f4d10861248163575f85fe57a9d}\index{main.cpp@{main.cpp}!readStudentsFromCSV@{readStudentsFromCSV}}
+\index{readStudentsFromCSV@{readStudentsFromCSV}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{readStudentsFromCSV()}{readStudentsFromCSV()}}
+{\footnotesize\ttfamily \label{main_8cpp_ad7e66f4d10861248163575f85fe57a9d} 
+std::\+vector$<$ \doxymbox{\hyperlink{class_student}{Student}} $>$ read\+Students\+From\+CSV (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{filename}{}\end{DoxyParamCaption})}
+
+
+
+Чтение данных студентов из CSV-\/файла. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em filename} & Путь к CSV-\/файлу. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Вектор объектов \doxylink{class_student}{Student}. 
+\end{DoxyReturn}
+\Hypertarget{main_8cpp_a93db48df6a8f3f0c55f758d3c05f2a10}\index{main.cpp@{main.cpp}!writeStudentsToCSV@{writeStudentsToCSV}}
+\index{writeStudentsToCSV@{writeStudentsToCSV}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{writeStudentsToCSV()}{writeStudentsToCSV()}}
+{\footnotesize\ttfamily \label{main_8cpp_a93db48df6a8f3f0c55f758d3c05f2a10} 
+void write\+Students\+To\+CSV (\begin{DoxyParamCaption}\item[{const std::\+vector$<$ \doxymbox{\hyperlink{class_student}{Student}} $>$ \&}]{students}{, }\item[{const std::\+string \&}]{filename}{}\end{DoxyParamCaption})}
+
+
+
+Запись вектора студентов в CSV-\/файл. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em students} & Вектор студентов. \\
+\hline
+{\em filename} & Имя выходного файла. \\
+\hline
+\end{DoxyParams}

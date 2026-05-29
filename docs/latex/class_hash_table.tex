@@ -1,0 +1,93 @@
+\doxysection{Класс Hash\+Table}
+\hypertarget{class_hash_table}{}\label{class_hash_table}\index{HashTable@{HashTable}}
+
+
+Хэш-\/таблица с разрешением коллизий методом цепочек.  
+
+
+
+
+{\ttfamily \+\#include $<$Hash\+Table.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_hash_table_a4e0e5702ec19efb78435b0049515ef8c}{Hash\+Table}} (size\+\_\+t buckets=1000003)
+\begin{DoxyCompactList}\small\item\em Конструктор. \end{DoxyCompactList}\item 
+void \doxymbox{\hyperlink{class_hash_table_a0c223e31cd7908d5537e24a4541c03ba}{insert}} (const \doxymbox{\hyperlink{class_student}{Student}} \&s)
+\begin{DoxyCompactList}\small\item\em Вставка студента в таблицу. \end{DoxyCompactList}\item 
+std::\+vector$<$ \doxymbox{\hyperlink{class_student}{Student}} $>$ \doxymbox{\hyperlink{class_hash_table_a23dac486b9bb2dfaa92d096d80d94e6e}{search}} (const std::\+string \&key) const
+\begin{DoxyCompactList}\small\item\em Поиск всех студентов с заданным ключом. \end{DoxyCompactList}\item 
+\Hypertarget{class_hash_table_a71b8dca2be787ae6f7b0c2f566d5d708}\label{class_hash_table_a71b8dca2be787ae6f7b0c2f566d5d708} 
+size\+\_\+t {\bfseries get\+Collisions} () const
+\begin{DoxyCompactList}\small\item\em Возвращает количество коллизий. \end{DoxyCompactList}\item 
+\Hypertarget{class_hash_table_aebd728c797a6b8beb70ebc0961fd2571}\label{class_hash_table_aebd728c797a6b8beb70ebc0961fd2571} 
+void {\bfseries reset\+Collisions} ()
+\begin{DoxyCompactList}\small\item\em Сброс счётчика коллизий (для повторного использования). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Хэш-\/таблица с разрешением коллизий методом цепочек. 
+
+\label{doc-constructors}
+\Hypertarget{class_hash_table_doc-constructors}
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{class_hash_table_a4e0e5702ec19efb78435b0049515ef8c}\index{HashTable@{HashTable}!HashTable@{HashTable}}
+\index{HashTable@{HashTable}!HashTable@{HashTable}}
+\doxysubsubsection{\texorpdfstring{HashTable()}{HashTable()}}
+{\footnotesize\ttfamily \label{class_hash_table_a4e0e5702ec19efb78435b0049515ef8c} 
+Hash\+Table::\+\+Hash\+Table (\begin{DoxyParamCaption}\item[{size\+\_\+t}]{buckets}{ = {\ttfamily 1000003}}\end{DoxyParamCaption})}
+
+
+
+Конструктор. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em buckets} & Количество бакетов (рекомендуется простое число). \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_hash_table_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_hash_table_a0c223e31cd7908d5537e24a4541c03ba}\index{HashTable@{HashTable}!insert@{insert}}
+\index{insert@{insert}!HashTable@{HashTable}}
+\doxysubsubsection{\texorpdfstring{insert()}{insert()}}
+{\footnotesize\ttfamily \label{class_hash_table_a0c223e31cd7908d5537e24a4541c03ba} 
+void Hash\+Table::\+insert (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_student}{Student}} \&}]{s}{}\end{DoxyParamCaption})}
+
+
+
+Вставка студента в таблицу. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Студент. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_hash_table_a23dac486b9bb2dfaa92d096d80d94e6e}\index{HashTable@{HashTable}!search@{search}}
+\index{search@{search}!HashTable@{HashTable}}
+\doxysubsubsection{\texorpdfstring{search()}{search()}}
+{\footnotesize\ttfamily \label{class_hash_table_a23dac486b9bb2dfaa92d096d80d94e6e} 
+std::\+vector$<$ \doxymbox{\hyperlink{class_student}{Student}} $>$ Hash\+Table::\+search (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{key}{}\end{DoxyParamCaption}) const}
+
+
+
+Поиск всех студентов с заданным ключом. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em key} & Искомое ФИО. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Вектор найденных студентов. 
+\end{DoxyReturn}
+
+
+Объявления и описания членов классов находятся в файлах:\+\begin{DoxyCompactItemize}
+\item 
+src/\+Hash\+Table.\+h\item 
+src/\+Hash\+Table.\+cpp\end{DoxyCompactItemize}

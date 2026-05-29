@@ -1,0 +1,275 @@
+\doxysection{Класс Student}
+\hypertarget{class_student}{}\label{class_student}\index{Student@{Student}}
+
+
+Класс, представляющий студента.  
+
+
+
+
+{\ttfamily \+\#include $<$Student.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\doxymbox{\hyperlink{class_student_af9168cedbfa5565cf0b20c1a9d3f5c9d}{Student}} ()
+\begin{DoxyCompactList}\small\item\em Конструктор по умолчанию. \end{DoxyCompactList}\item 
+\doxymbox{\hyperlink{class_student_a7c32d8d183769a9c3bfbb0e0f763c8ca}{Student}} (const std::\+string \&name, const std::\+string \&fac, int group, double score)
+\begin{DoxyCompactList}\small\item\em Конструктор с параметрами. \end{DoxyCompactList}\item 
+\Hypertarget{class_student_a92d33a757275b7a237910e974cd8bd0f}\label{class_student_a92d33a757275b7a237910e974cd8bd0f} 
+{\bfseries \texorpdfstring{$\sim$}{\string~}\+Student} ()=default
+\begin{DoxyCompactList}\small\item\em Деструктор. \end{DoxyCompactList}\item 
+\Hypertarget{class_student_a7dbd31035aac3caf2a087a0e5efae202}\label{class_student_a7dbd31035aac3caf2a087a0e5efae202} 
+std::\+string {\bfseries get\+Full\+Name} () const
+\begin{DoxyCompactList}\small\item\em Геттер для ФИО. \end{DoxyCompactList}\item 
+\Hypertarget{class_student_ae6cab24044337246832cc35583974446}\label{class_student_ae6cab24044337246832cc35583974446} 
+std::\+string {\bfseries get\+Faculty} () const
+\begin{DoxyCompactList}\small\item\em Геттер для факультета. \end{DoxyCompactList}\item 
+\Hypertarget{class_student_a53ddd22cc3d09ba2b6b075bb12929b05}\label{class_student_a53ddd22cc3d09ba2b6b075bb12929b05} 
+int {\bfseries get\+Group\+Number} () const
+\begin{DoxyCompactList}\small\item\em Геттер для номера группы. \end{DoxyCompactList}\item 
+\Hypertarget{class_student_a71922d23e035f56324741998625425d8}\label{class_student_a71922d23e035f56324741998625425d8} 
+double {\bfseries get\+Average\+Score} () const
+\begin{DoxyCompactList}\small\item\em Геттер для среднего балла. \end{DoxyCompactList}\item 
+\Hypertarget{class_student_a651fab981c8a40ea5d81fb336b798aeb}\label{class_student_a651fab981c8a40ea5d81fb336b798aeb} 
+void {\bfseries set\+Full\+Name} (const std::\+string \&name)
+\begin{DoxyCompactList}\small\item\em Сеттер для ФИО. \end{DoxyCompactList}\item 
+\Hypertarget{class_student_a003b1865fbbae9014970a49c90bf4d39}\label{class_student_a003b1865fbbae9014970a49c90bf4d39} 
+void {\bfseries set\+Faculty} (const std::\+string \&fac)
+\begin{DoxyCompactList}\small\item\em Сеттер для факультета. \end{DoxyCompactList}\item 
+\Hypertarget{class_student_ab2c95b11ae5c499a4b3c3f0d5db367a8}\label{class_student_ab2c95b11ae5c499a4b3c3f0d5db367a8} 
+void {\bfseries set\+Group\+Number} (int group)
+\begin{DoxyCompactList}\small\item\em Сеттер для номера группы. \end{DoxyCompactList}\item 
+\Hypertarget{class_student_a628326f076ce837d34fa430324e6f459}\label{class_student_a628326f076ce837d34fa430324e6f459} 
+void {\bfseries set\+Average\+Score} (double score)
+\begin{DoxyCompactList}\small\item\em Сеттер для среднего балла. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_student_a44b0dc0efbc95f687706f28363e897db}{operator$<$}} (const \doxymbox{\hyperlink{class_student}{Student}} \&other) const
+\begin{DoxyCompactList}\small\item\em Оператор меньше. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_student_a8ed21df54035f4067179661924875aac}{operator$>$}} (const \doxymbox{\hyperlink{class_student}{Student}} \&other) const
+\begin{DoxyCompactList}\small\item\em Оператор больше. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_student_aa4ecd827ebc2511de260111380a3b233}{operator$<$=}} (const \doxymbox{\hyperlink{class_student}{Student}} \&other) const
+\begin{DoxyCompactList}\small\item\em Оператор меньше или равно. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_student_aeb3192f254bbc4d170847898b48d11a4}{operator$>$=}} (const \doxymbox{\hyperlink{class_student}{Student}} \&other) const
+\begin{DoxyCompactList}\small\item\em Оператор больше или равно. \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_student_a8f7c31ed0e331481ac58f12b2e822047}{operator==}} (const \doxymbox{\hyperlink{class_student}{Student}} \&other) const
+\begin{DoxyCompactList}\small\item\em Оператор двойное равно \end{DoxyCompactList}\item 
+bool \doxymbox{\hyperlink{class_student_aff490c605b6d490629759cad2795f2e8}{operator!=}} (const \doxymbox{\hyperlink{class_student}{Student}} \&other) const
+\begin{DoxyCompactList}\small\item\em Оператор неравно \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Друзья}
+\begin{DoxyCompactItemize}
+\item 
+std::\+ostream \& \doxymbox{\hyperlink{class_student_a07bff4b34ee18e927d9e711b6aef336f}{operator$<$$<$}} (std::\+ostream \&os, const \doxymbox{\hyperlink{class_student}{Student}} \&s)
+\begin{DoxyCompactList}\small\item\em Оператор вывода в поток. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс, представляющий студента. 
+
+Содержит ФИО, факультет, номер группы и средний балл. 
+
+\label{doc-constructors}
+\Hypertarget{class_student_doc-constructors}
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{class_student_af9168cedbfa5565cf0b20c1a9d3f5c9d}\index{Student@{Student}!Student@{Student}}
+\index{Student@{Student}!Student@{Student}}
+\doxysubsubsection{\texorpdfstring{Student()}{Student()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily \label{class_student_af9168cedbfa5565cf0b20c1a9d3f5c9d} 
+Student::\+\+Student (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Конструктор по умолчанию. 
+
+Инициализирует все поля пустыми значениями. \Hypertarget{class_student_a7c32d8d183769a9c3bfbb0e0f763c8ca}\index{Student@{Student}!Student@{Student}}
+\index{Student@{Student}!Student@{Student}}
+\doxysubsubsection{\texorpdfstring{Student()}{Student()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily \label{class_student_a7c32d8d183769a9c3bfbb0e0f763c8ca} 
+Student::\+\+Student (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{name}{, }\item[{const std::\+string \&}]{fac}{, }\item[{int}]{group}{, }\item[{double}]{score}{}\end{DoxyParamCaption})}
+
+
+
+Конструктор с параметрами. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em name} & ФИО \\
+\hline
+{\em fac} & Факультет \\
+\hline
+{\em group} & Номер группы \\
+\hline
+{\em score} & Средний балл\\
+\hline
+{\em name} & ФИО студента. \\
+\hline
+{\em fac} & Факультет. \\
+\hline
+{\em group} & Номер группы. \\
+\hline
+{\em score} & Средний балл. \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_student_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_student_aff490c605b6d490629759cad2795f2e8}\index{Student@{Student}!operator"!=@{operator"!=}}
+\index{operator"!=@{operator"!=}!Student@{Student}}
+\doxysubsubsection{\texorpdfstring{operator"!=()}{operator!=()}}
+{\footnotesize\ttfamily \label{class_student_aff490c605b6d490629759cad2795f2e8} 
+bool Student::\+operator!= (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_student}{Student}} \&}]{other}{}\end{DoxyParamCaption}) const}
+
+
+
+Оператор неравно 
+
+Оператор неравенства.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em other} & Другой студент. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если не все поля совпадают или не совпадают вообще. 
+\end{DoxyReturn}
+\Hypertarget{class_student_a44b0dc0efbc95f687706f28363e897db}\index{Student@{Student}!operator$<$@{operator$<$}}
+\index{operator$<$@{operator$<$}!Student@{Student}}
+\doxysubsubsection{\texorpdfstring{operator$<$()}{operator<()}}
+{\footnotesize\ttfamily \label{class_student_a44b0dc0efbc95f687706f28363e897db} 
+bool Student::\+operator$<$ (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_student}{Student}} \&}]{other}{}\end{DoxyParamCaption}) const}
+
+
+
+Оператор меньше. 
+
+Оператор "{}меньше"{}.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em other} & Другой студент. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если this должен идти раньше other при сортировке.
+\end{DoxyReturn}
+Сравнение выполняется в порядке:\+ средний балл (чем выше, тем "{}меньше"{}), затем ФИО, затем факультет. 
+\begin{DoxyParams}{Аргументы}
+{\em other} & Другой студент. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если текущий студент должен идти раньше other при сортировке. 
+\end{DoxyReturn}
+\Hypertarget{class_student_aa4ecd827ebc2511de260111380a3b233}\index{Student@{Student}!operator$<$=@{operator$<$=}}
+\index{operator$<$=@{operator$<$=}!Student@{Student}}
+\doxysubsubsection{\texorpdfstring{operator$<$=()}{operator<=()}}
+{\footnotesize\ttfamily \label{class_student_aa4ecd827ebc2511de260111380a3b233} 
+bool Student::\+operator$<$= (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_student}{Student}} \&}]{other}{}\end{DoxyParamCaption}) const}
+
+
+
+Оператор меньше или равно. 
+
+Оператор "{}больше или равно"{}.
+
+Реализован с помощью оператора меньше 
+\begin{DoxyParams}{Аргументы}
+{\em other} & Другой студент. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если текущий студент не должен идти раньше other при сортировке. 
+\end{DoxyReturn}
+\Hypertarget{class_student_a8f7c31ed0e331481ac58f12b2e822047}\index{Student@{Student}!operator==@{operator==}}
+\index{operator==@{operator==}!Student@{Student}}
+\doxysubsubsection{\texorpdfstring{operator==()}{operator==()}}
+{\footnotesize\ttfamily \label{class_student_a8f7c31ed0e331481ac58f12b2e822047} 
+bool Student::\+operator== (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_student}{Student}} \&}]{other}{}\end{DoxyParamCaption}) const}
+
+
+
+Оператор двойное равно 
+
+Оператор равенства.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em other} & Другой студент. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если все поля совпадают. 
+\end{DoxyReturn}
+\Hypertarget{class_student_a8ed21df54035f4067179661924875aac}\index{Student@{Student}!operator$>$@{operator$>$}}
+\index{operator$>$@{operator$>$}!Student@{Student}}
+\doxysubsubsection{\texorpdfstring{operator$>$()}{operator>()}}
+{\footnotesize\ttfamily \label{class_student_a8ed21df54035f4067179661924875aac} 
+bool Student::\+operator$>$ (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_student}{Student}} \&}]{other}{}\end{DoxyParamCaption}) const}
+
+
+
+Оператор больше. 
+
+Оператор "{}больше"{}.
+
+Реализован с помощью оператора меньше 
+\begin{DoxyParams}{Аргументы}
+{\em other} & Другой студент. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если текущий студент должен идти позже other при сортировке. 
+\end{DoxyReturn}
+\Hypertarget{class_student_aeb3192f254bbc4d170847898b48d11a4}\index{Student@{Student}!operator$>$=@{operator$>$=}}
+\index{operator$>$=@{operator$>$=}!Student@{Student}}
+\doxysubsubsection{\texorpdfstring{operator$>$=()}{operator>=()}}
+{\footnotesize\ttfamily \label{class_student_aeb3192f254bbc4d170847898b48d11a4} 
+bool Student::\+operator$>$= (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_student}{Student}} \&}]{other}{}\end{DoxyParamCaption}) const}
+
+
+
+Оператор больше или равно. 
+
+Оператор "{}меньше или равно"{}.
+
+Реализован с помощью оператора меньше 
+\begin{DoxyParams}{Аргументы}
+{\em other} & Другой студент. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если текущий студент не должен идти позже other при сортировке. 
+\end{DoxyReturn}
+
+
+\label{doc-related-members}
+\Hypertarget{class_student_doc-related-members}
+\doxysubsection{Друзья класса и относящимся к классу обозначения}
+\Hypertarget{class_student_a07bff4b34ee18e927d9e711b6aef336f}\index{Student@{Student}!operator$<$$<$@{operator$<$$<$}}
+\index{operator$<$$<$@{operator$<$$<$}!Student@{Student}}
+\doxysubsubsection{\texorpdfstring{operator$<$$<$}{operator<<}}
+{\footnotesize\ttfamily \label{class_student_a07bff4b34ee18e927d9e711b6aef336f} 
+std::\+ostream \& operator$<$$<$ (\begin{DoxyParamCaption}\item[{std::\+ostream \&}]{os}{, }\item[{const \doxymbox{\hyperlink{class_student}{Student}} \&}]{s}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [friend]}}
+
+
+
+Оператор вывода в поток. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em os} & Поток вывода. \\
+\hline
+{\em s} & Студент. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Ссылка на поток.
+\end{DoxyReturn}
+Формат:\+ ФИО, факультет, группа, балл (с двумя знаками после запятой). 
+
+Объявления и описания членов классов находятся в файлах:\+\begin{DoxyCompactItemize}
+\item 
+src/\+Student.\+h\item 
+src/\+\doxymbox{\hyperlink{_student_8cpp}{Student.\+cpp}}\end{DoxyCompactItemize}

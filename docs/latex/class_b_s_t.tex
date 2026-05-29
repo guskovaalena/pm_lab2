@@ -1,0 +1,67 @@
+\doxysection{Класс BST}
+\hypertarget{class_b_s_t}{}\label{class_b_s_t}\index{BST@{BST}}
+
+
+Класс бинарного дерева поиска (не балансированного).  
+
+
+
+
+{\ttfamily \+\#include $<$BST.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \doxymbox{\hyperlink{class_b_s_t_ab5944e1d0bb7ca6e6d80f85e4163f448}{insert}} (const \doxymbox{\hyperlink{class_student}{Student}} \&s)
+\begin{DoxyCompactList}\small\item\em Вставка студента в дерево. \end{DoxyCompactList}\item 
+std::\+vector$<$ \doxymbox{\hyperlink{class_student}{Student}} $>$ \doxymbox{\hyperlink{class_b_s_t_a6541c2d03aa2b364561f68706aefe860}{search}} (const std::\+string \&key) const
+\begin{DoxyCompactList}\small\item\em Поиск всех студентов с указанным ключом. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс бинарного дерева поиска (не балансированного). 
+
+Хранит студентов, сгруппированных по ключу (ФИО). Допускает дубликаты ключей – они помещаются в вектор узла. 
+
+\label{doc-func-members}
+\Hypertarget{class_b_s_t_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_b_s_t_ab5944e1d0bb7ca6e6d80f85e4163f448}\index{BST@{BST}!insert@{insert}}
+\index{insert@{insert}!BST@{BST}}
+\doxysubsubsection{\texorpdfstring{insert()}{insert()}}
+{\footnotesize\ttfamily \label{class_b_s_t_ab5944e1d0bb7ca6e6d80f85e4163f448} 
+void BST::\+insert (\begin{DoxyParamCaption}\item[{const \doxymbox{\hyperlink{class_student}{Student}} \&}]{s}{}\end{DoxyParamCaption})}
+
+
+
+Вставка студента в дерево. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & Студент. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_b_s_t_a6541c2d03aa2b364561f68706aefe860}\index{BST@{BST}!search@{search}}
+\index{search@{search}!BST@{BST}}
+\doxysubsubsection{\texorpdfstring{search()}{search()}}
+{\footnotesize\ttfamily \label{class_b_s_t_a6541c2d03aa2b364561f68706aefe860} 
+std::\+vector$<$ \doxymbox{\hyperlink{class_student}{Student}} $>$ BST::\+search (\begin{DoxyParamCaption}\item[{const std::\+string \&}]{key}{}\end{DoxyParamCaption}) const}
+
+
+
+Поиск всех студентов с указанным ключом. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em key} & Искомое ФИО. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Вектор найденных студентов. 
+\end{DoxyReturn}
+
+
+Объявления и описания членов классов находятся в файлах:\+\begin{DoxyCompactItemize}
+\item 
+src/\+BST.\+h\item 
+src/\+BST.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,35 @@
+\doxysection{Hash\+Table.\+h}
+\hypertarget{_hash_table_8h_source}{}\label{_hash_table_8h_source}\index{src/HashTable.h@{src/HashTable.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ HASHTABLE\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ HASHTABLE\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <list>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}Student.h"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00012\ \textcolor{keyword}{class\ }\doxymbox{\hyperlink{class_hash_table_a4e0e5702ec19efb78435b0049515ef8c}{HashTable}}\ \{}
+\DoxyCodeLine{00013\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00014\ \ \ \ \ std::vector<std::list<Student>>\ table;}
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ bucketCount;}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ collisions;\ \ \ }
+\DoxyCodeLine{00017\ \ \ \ \ }
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ hash(\textcolor{keyword}{const}\ std::string\&\ key)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00024\ \ \ \ \ }
+\DoxyCodeLine{00025\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00030\ \ \ \ \ \doxymbox{\hyperlink{class_hash_table_a4e0e5702ec19efb78435b0049515ef8c}{HashTable}}(\textcolor{keywordtype}{size\_t}\ buckets\ =\ 1000003);}
+\DoxyCodeLine{00031\ \ \ \ \ }
+\DoxyCodeLine{00036\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_hash_table_a0c223e31cd7908d5537e24a4541c03ba}{insert}}(\textcolor{keyword}{const}\ \doxymbox{\hyperlink{class_student}{Student}}\&\ s);}
+\DoxyCodeLine{00037\ \ \ \ \ }
+\DoxyCodeLine{00043\ \ \ \ \ std::vector<Student>\ \doxymbox{\hyperlink{class_hash_table_a23dac486b9bb2dfaa92d096d80d94e6e}{search}}(\textcolor{keyword}{const}\ std::string\&\ key)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00044\ \ \ \ \ }
+\DoxyCodeLine{00048\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ \doxymbox{\hyperlink{class_hash_table_a71b8dca2be787ae6f7b0c2f566d5d708}{getCollisions}}()\textcolor{keyword}{\ const\ }\{\ \textcolor{keywordflow}{return}\ collisions;\ \}}
+\DoxyCodeLine{00049\ \ \ \ \ }
+\DoxyCodeLine{00053\ \ \ \ \ \textcolor{keywordtype}{void}\ \doxymbox{\hyperlink{class_hash_table_aebd728c797a6b8beb70ebc0961fd2571}{resetCollisions}}()\ \{\ collisions\ =\ 0;\ \}}
+\DoxyCodeLine{00054\ \};}
+\DoxyCodeLine{00055\ }
+\DoxyCodeLine{00056\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
